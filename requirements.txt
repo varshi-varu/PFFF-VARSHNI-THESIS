@@ -1,0 +1,9 @@
+# PFFF v11 — Requirements
+numpy
+scipy
+pandas
+matplotlib
+plotly
+openpyxl
+streamlit
+
